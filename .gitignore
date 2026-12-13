@@ -1,0 +1,13 @@
+# Dataset (not required in the submission)
+seg_train/
+seg_test/
+# Trained weights and checkpoints (too large for GitHub)
+results/
+.keras-cache/
+# Local environments and run logs
+.venv-metal/
+.training/
+# Local backups of the notebook
+*.before_*.ipynb
+*.executed.ipynb
+.DS_Store

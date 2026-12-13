@@ -1,0 +1,11 @@
+# Python 3.9
+tensorflow==2.18.0
+keras==3.10.0
+numpy==2.0.2
+pandas==2.3.3
+matplotlib==3.9.4
+scikit-learn==1.6.1
+opencv-python==5.1.0.95
+h5py==3.14.0
+# Optional, Apple-silicon GPU only:
+# tensorflow-metal==1.2.0
